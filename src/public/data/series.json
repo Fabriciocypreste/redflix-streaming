@@ -1,0 +1,62 @@
+[
+  {
+    "nome": "Breaking Bad",
+    "logo": "https://image.tmdb.org/t/p/w500/ztkUQFLlC19CCMYHW9o1zWhJRNU.jpg",
+    "categoria": "drama",
+    "url": "https://example.com/series/breaking-bad"
+  },
+  {
+    "nome": "Game of Thrones",
+    "logo": "https://image.tmdb.org/t/p/w500/1XS1oqL89opfnbLl8WnZY1O1uJx.jpg",
+    "categoria": "fantasia",
+    "url": "https://example.com/series/game-of-thrones"
+  },
+  {
+    "nome": "Stranger Things",
+    "logo": "https://image.tmdb.org/t/p/w500/49WJfeN0moxb9IPfGn8AIqMGskD.jpg",
+    "categoria": "ficcao",
+    "url": "https://example.com/series/stranger-things"
+  },
+  {
+    "nome": "The Crown",
+    "logo": "https://image.tmdb.org/t/p/w500/1M876KPjulVwppEpldhdc8V4o68.jpg",
+    "categoria": "drama",
+    "url": "https://example.com/series/the-crown"
+  },
+  {
+    "nome": "The Mandalorian",
+    "logo": "https://image.tmdb.org/t/p/w500/sWgBv7LV2PRoQgkxwlibdGXKz1S.jpg",
+    "categoria": "ficcao",
+    "url": "https://example.com/series/mandalorian"
+  },
+  {
+    "nome": "The Witcher",
+    "logo": "https://image.tmdb.org/t/p/w500/7vjaCdMw15FEbXyLQTVa04URsPm.jpg",
+    "categoria": "fantasia",
+    "url": "https://example.com/series/witcher"
+  },
+  {
+    "nome": "Peaky Blinders",
+    "logo": "https://image.tmdb.org/t/p/w500/vUUqzWa2LnHIVqkaKVlVGkVcZIW.jpg",
+    "categoria": "crime",
+    "url": "https://example.com/series/peaky-blinders"
+  },
+  {
+    "nome": "The Boys",
+    "logo": "https://image.tmdb.org/t/p/w500/mY7SeH4HFFxW1hiI6cWuwCRKptN.jpg",
+    "categoria": "acao",
+    "url": "https://example.com/series/the-boys"
+  },
+  {
+    "nome": "The Last of Us",
+    "logo": "https://image.tmdb.org/t/p/w500/uKvVjHNqB5VmOrdxqAt2F7J78ED.jpg",
+    "categoria": "drama",
+    "url": "https://example.com/series/last-of-us"
+  },
+  {
+    "nome": "Wednesday",
+    "logo": "https://image.tmdb.org/t/p/w500/9PFonBhy4cQy7Jz20NpMygczOkv.jpg",
+    "categoria": "comedia",
+    "url": "https://example.com/series/wednesday"
+  }
+]
